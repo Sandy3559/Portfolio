@@ -88,14 +88,14 @@ const Testimonials = () => {
                 exit={{ opacity: 0, x: -50 }}
                 transition={{ duration: 0.5 }}
               >
-                <Card className="glass-morphism border-2 border-portfolio-primary/10 hover:border-portfolio-primary/20 transition-all duration-300">
+                <Card className="glass-morphism border-2 border-portfolioPrimary/10 hover:border-portfolioPrimary/20 transition-all duration-300">
                   <CardContent className="p-8 md:p-12 text-center space-y-8">
                     {/* Quote Icon */}
                     <motion.div
                       initial={{ scale: 0 }}
                       animate={{ scale: 1 }}
                       transition={{ delay: 0.3, type: "spring", stiffness: 200 }}
-                      className="w-16 h-16 bg-gradient-to-br from-portfolio-primary to-portfolio-secondary rounded-full flex items-center justify-center mx-auto shadow-glow"
+                      className="w-16 h-16 bg-gradient-to-br from-portfolioPrimary to-portfolioSecondary rounded-full flex items-center justify-center mx-auto shadow-glow"
                     >
                       <Quote className="h-8 w-8 text-white" />
                     </motion.div>
@@ -140,7 +140,7 @@ const Testimonials = () => {
                         <p className="text-muted-foreground">
                           {testimonials[currentTestimonial].role}
                         </p>
-                        <p className="text-portfolio-primary font-medium">
+                        <p className="text-portfolioPrimary font-medium">
                           {testimonials[currentTestimonial].company}
                         </p>
                       </div>
@@ -148,7 +148,7 @@ const Testimonials = () => {
 
                     {/* Project Badge */}
                     <div className="inline-block">
-                      <span className="px-4 py-2 bg-portfolio-primary/10 text-portfolio-primary rounded-full text-sm font-medium">
+                      <span className="px-4 py-2 bg-portfolioPrimary/10 text-portfolioPrimary rounded-full text-sm font-medium">
                         Project: {testimonials[currentTestimonial].project}
                       </span>
                     </div>
@@ -163,7 +163,7 @@ const Testimonials = () => {
                 variant="outline"
                 size="icon"
                 onClick={prevTestimonial}
-                className="hover:border-portfolio-primary hover:text-portfolio-primary hover-glow"
+                className="hover:border-portfolioPrimary hover:text-portfolioPrimary hover-glow"
               >
                 <ChevronLeft className="h-4 w-4" />
               </Button>
@@ -172,7 +172,7 @@ const Testimonials = () => {
                 variant="outline"
                 size="icon"
                 onClick={nextTestimonial}
-                className="hover:border-portfolio-primary hover:text-portfolio-primary hover-glow"
+                className="hover:border-portfolioPrimary hover:text-portfolioPrimary hover-glow"
               >
                 <ChevronRight className="h-4 w-4" />
               </Button>
@@ -186,7 +186,7 @@ const Testimonials = () => {
                   onClick={() => setCurrentTestimonial(index)}
                   className={`w-2 h-2 rounded-full transition-all duration-300 ${
                     index === currentTestimonial
-                      ? 'bg-portfolio-primary scale-125'
+                      ? 'bg-portfolioPrimary scale-125'
                       : 'bg-muted-foreground/30 hover:bg-muted-foreground/50'
                   }`}
                 />

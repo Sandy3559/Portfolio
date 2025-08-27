@@ -79,7 +79,7 @@ const Navbar = () => {
                   e.preventDefault()
                   scrollToSection(item.href)
                 }}
-                className="text-foreground hover:text-portfolio-primary transition-colors cursor-pointer relative group"
+                className="text-foreground hover:text-portfolioPrimary transition-colors cursor-pointer relative group"
                 initial={{ opacity: 0, y: -20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: index * 0.1 }}
@@ -87,7 +87,7 @@ const Navbar = () => {
               >
                 {item.name}
                 <motion.div
-                  className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-portfolio-primary to-portfolio-secondary group-hover:w-full transition-all duration-300"
+                  className="absolute -bottom-1 left-0 w-0 h-0.5 bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary group-hover:w-full transition-all duration-300"
                 />
               </motion.a>
             ))}
@@ -145,7 +145,7 @@ const Navbar = () => {
                   e.preventDefault()
                   scrollToSection(item.href)
                 }}
-                className="block text-foreground hover:text-portfolio-primary transition-colors cursor-pointer"
+                className="block text-foreground hover:text-portfolioPrimary transition-colors cursor-pointer"
                 initial={{ opacity: 0, x: -20 }}
                 animate={{ 
                   opacity: isMobileMenuOpen ? 1 : 0, 

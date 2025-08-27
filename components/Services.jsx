@@ -103,10 +103,10 @@ const Services = () => {
                 }}
                 className="group"
               >
-                <Card className="h-full hover:shadow-glow-lg transition-all duration-300 border-2 hover:border-portfolio-primary/20 bg-card/50 backdrop-blur-sm">
+                <Card className="h-full hover:shadow-glow-lg transition-all duration-300 border-2 hover:border-portfolioPrimary/20 bg-card/50 backdrop-blur-sm">
                   <CardHeader className="space-y-4">
                     <motion.div
-                      className="w-16 h-16 bg-gradient-to-br from-portfolio-primary to-portfolio-secondary rounded-2xl flex items-center justify-center shadow-glow group-hover:shadow-glow-lg transition-all duration-300"
+                      className="w-16 h-16 bg-gradient-to-br from-portfolioPrimary to-portfolioSecondary rounded-2xl flex items-center justify-center shadow-glow group-hover:shadow-glow-lg transition-all duration-300"
                       whileHover={{ 
                         rotate: 5,
                         scale: 1.1
@@ -115,7 +115,7 @@ const Services = () => {
                       <service.icon className="h-8 w-8 text-white" />
                     </motion.div>
                     
-                    <CardTitle className="text-xl font-bold group-hover:text-portfolio-primary transition-colors duration-300">
+                    <CardTitle className="text-xl font-bold group-hover:text-portfolioPrimary transition-colors duration-300">
                       {service.title}
                     </CardTitle>
                   </CardHeader>
@@ -136,7 +136,7 @@ const Services = () => {
                           className="flex items-center text-sm"
                         >
                           <motion.div
-                            className="w-1.5 h-1.5 bg-portfolio-primary rounded-full mr-3"
+                            className="w-1.5 h-1.5 bg-portfolioPrimary rounded-full mr-3"
                             whileHover={{ scale: 1.5 }}
                           />
                           <span className="text-muted-foreground">{feature}</span>
@@ -152,7 +152,7 @@ const Services = () => {
           {/* CTA Section */}
           <motion.div
             variants={cardVariants}
-            className="text-center space-y-6 bg-gradient-to-r from-portfolio-primary/5 to-portfolio-secondary/5 rounded-3xl p-8 md:p-12"
+            className="text-center space-y-6 bg-gradient-to-r from-portfolioPrimary/5 to-portfolioSecondary/5 rounded-3xl p-8 md:p-12"
           >
             <h3 className="text-2xl md:text-3xl font-bold">
               Ready to Start Your <span className="gradient-text">Project</span>?
@@ -164,7 +164,7 @@ const Services = () => {
             <motion.button
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
-              className="bg-gradient-to-r from-portfolio-primary to-portfolio-secondary text-white px-8 py-3 rounded-full font-medium hover-glow transition-all duration-300"
+              className="bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary text-white px-8 py-3 rounded-full font-medium hover-glow transition-all duration-300"
               onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
             >
               Get In Touch

@@ -25,7 +25,7 @@ const ScrollProgress = () => {
       transition={{ duration: 0.3 }}
     >
       <motion.div
-        className="h-full bg-gradient-to-r from-portfolio-primary to-portfolio-secondary"
+        className="h-full bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary"
         style={{ 
           scaleX: scrollProgress / 100,
           transformOrigin: '0%'

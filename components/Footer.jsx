@@ -76,7 +76,7 @@ const Footer = () => {
                       e.preventDefault()
                       scrollToSection(link.href)
                     }}
-                    className="text-muted-foreground hover:text-portfolio-primary transition-colors cursor-pointer inline-block"
+                    className="text-muted-foreground hover:text-portfolioPrimary transition-colors cursor-pointer inline-block"
                     whileHover={{ x: 5 }}
                   >
                     {link.name}
@@ -129,7 +129,7 @@ const Footer = () => {
                 <motion.a
                   key={label}
                   href={href}
-                  className="w-10 h-10 bg-muted hover:bg-portfolio-primary rounded-full flex items-center justify-center text-muted-foreground hover:text-white transition-all duration-300 hover-glow"
+                  className="w-10 h-10 bg-muted hover:bg-portfolioPrimary rounded-full flex items-center justify-center text-muted-foreground hover:text-white transition-all duration-300 hover-glow"
                   whileHover={{ scale: 1.1, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                 >
@@ -143,7 +143,7 @@ const Footer = () => {
             <div className="pt-4">
               <Button
                 onClick={() => scrollToSection('#contact')}
-                className="bg-gradient-to-r from-portfolio-primary to-portfolio-secondary hover:from-portfolio-secondary hover:to-portfolio-accent hover-glow transition-all duration-300"
+                className="bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary hover:from-portfolioSecondary hover:to-portfolioAccent hover-glow transition-all duration-300"
               >
                 Start a Project
               </Button>
@@ -162,10 +162,10 @@ const Footer = () => {
           <div className="flex flex-col md:flex-row items-center space-y-2 md:space-y-0 md:space-x-6 text-sm text-muted-foreground">
             <p>&copy; {currentYear} Alex Johnson. All rights reserved.</p>
             <div className="flex space-x-6">
-              <a href="#" className="hover:text-portfolio-primary transition-colors">
+              <a href="#" className="hover:text-portfolioPrimary transition-colors">
                 Privacy Policy
               </a>
-              <a href="#" className="hover:text-portfolio-primary transition-colors">
+              <a href="#" className="hover:text-portfolioPrimary transition-colors">
                 Terms of Service
               </a>
             </div>
@@ -176,7 +176,7 @@ const Footer = () => {
             variant="outline"
             size="icon"
             onClick={scrollToTop}
-            className="hover:border-portfolio-primary hover:text-portfolio-primary hover-glow"
+            className="hover:border-portfolioPrimary hover:text-portfolioPrimary hover-glow"
           >
             <ArrowUp className="h-4 w-4" />
           </Button>
@@ -184,7 +184,7 @@ const Footer = () => {
       </div>
 
       {/* Decorative Elements */}
-      <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-portfolio-primary via-portfolio-secondary to-portfolio-accent"></div>
+      <div className="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-portfolioPrimary via-portfolioSecondary to-portfolioAccent"></div>
     </footer>
   )
 }

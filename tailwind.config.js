@@ -69,11 +69,9 @@ module.exports = {
                                 ring: 'hsl(var(--sidebar-ring))'
                         },
                         // UNIQUE COLORS FOR PORTFOLIO
-                        'portfolio-primary': 'hsl(var(--portfolio-primary))',
-                        'portfolio-secondary': 'hsl(var(--portfolio-secondary))',
-                        'portfolio-accent': 'hsl(var(--portfolio-accent))',
-                        'gradient-from': 'hsl(var(--gradient-from))',
-                        'gradient-to': 'hsl(var(--gradient-to))',
+                        portfolioPrimary: 'hsl(var(--portfolio-primary))',
+                        portfolioSecondary: 'hsl(var(--portfolio-secondary))',
+                        portfolioAccent: 'hsl(var(--portfolio-accent))',
                 },
                 borderRadius: {
                         lg: 'var(--radius)',
@@ -128,8 +126,7 @@ module.exports = {
                                 '50%': {
                                         transform: 'translateY(0)',
                                         'animation-timing-function': 'cubic-bezier(0, 0, 0.2, 1)'
-                                }
-                        }
+                          }
                 },
                 animation: {
                         'accordion-down': 'accordion-down 0.2s ease-out',
@@ -155,3 +152,4 @@ module.exports = {
     },
     plugins: [require("tailwindcss-animate")],
   }
+}

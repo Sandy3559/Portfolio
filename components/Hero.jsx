@@ -109,7 +109,7 @@ const Hero = () => {
             >
               <Button 
                 size="lg" 
-                className="hover-glow bg-gradient-to-r from-portfolio-primary to-portfolio-secondary hover:from-portfolio-secondary hover:to-portfolio-accent transition-all duration-300"
+                className="hover-glow bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary hover:from-portfolioSecondary hover:to-portfolioAccent transition-all duration-300"
               >
                 <Download className="mr-2 h-5 w-5" />
                 Download CV
@@ -118,7 +118,7 @@ const Hero = () => {
               <Button 
                 variant="outline" 
                 size="lg"
-                className="hover-glow border-portfolio-primary text-portfolio-primary hover:bg-portfolio-primary hover:text-white transition-all duration-300"
+                className="hover-glow border-portfolioPrimary text-portfolioPrimary hover:bg-portfolioPrimary hover:text-white transition-all duration-300"
                 onClick={() => document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' })}
               >
                 Let's Talk
@@ -138,7 +138,7 @@ const Hero = () => {
                 <motion.a
                   key={label}
                   href={href}
-                  className="text-muted-foreground hover:text-portfolio-primary transition-colors p-2 hover-glow rounded-full"
+                  className="text-muted-foreground hover:text-portfolioPrimary transition-colors p-2 hover-glow rounded-full"
                   whileHover={{ scale: 1.1, y: -2 }}
                   whileTap={{ scale: 0.95 }}
                   initial={{ opacity: 0, y: 20 }}
@@ -165,7 +165,7 @@ const Hero = () => {
                 transition={{ duration: 0.3 }}
               >
                 {/* Gradient Background */}
-                <div className="absolute inset-0 bg-gradient-to-br from-portfolio-primary/20 to-portfolio-secondary/20 rounded-2xl transform rotate-6 group-hover:rotate-3 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-br from-portfolioPrimary/20 to-portfolioSecondary/20 rounded-2xl transform rotate-6 group-hover:rotate-3 transition-transform duration-300" />
                 
                 {/* Image */}
                 <div className="relative bg-card rounded-2xl overflow-hidden shadow-2xl hover:shadow-glow-lg transition-all duration-300">
@@ -181,7 +181,7 @@ const Hero = () => {
 
                 {/* Floating Elements */}
                 <motion.div
-                  className="absolute -top-6 -right-6 w-12 h-12 bg-portfolio-primary rounded-full flex items-center justify-center shadow-glow"
+                  className="absolute -top-6 -right-6 w-12 h-12 bg-portfolioPrimary rounded-full flex items-center justify-center shadow-glow"
                   animate={{ y: [-10, 10, -10] }}
                   transition={{ duration: 4, repeat: Infinity }}
                 >
@@ -189,7 +189,7 @@ const Hero = () => {
                 </motion.div>
                 
                 <motion.div
-                  className="absolute -bottom-6 -left-6 w-16 h-16 bg-portfolio-secondary rounded-full flex items-center justify-center shadow-glow"
+                  className="absolute -bottom-6 -left-6 w-16 h-16 bg-portfolioSecondary rounded-full flex items-center justify-center shadow-glow"
                   animate={{ y: [10, -10, 10] }}
                   transition={{ duration: 3, repeat: Infinity }}
                 >
@@ -212,7 +212,7 @@ const Hero = () => {
         <motion.div
           animate={{ y: [0, 10, 0] }}
           transition={{ duration: 2, repeat: Infinity }}
-          className="flex flex-col items-center space-y-2 text-muted-foreground hover:text-portfolio-primary transition-colors"
+          className="flex flex-col items-center space-y-2 text-muted-foreground hover:text-portfolioPrimary transition-colors"
         >
           <span className="text-sm font-medium">Scroll Down</span>
           <ChevronDown className="h-6 w-6" />

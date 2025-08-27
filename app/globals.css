@@ -158,8 +158,6 @@
         --portfolio-primary: 263 70% 50%;
         --portfolio-secondary: 270 91% 65%;
         --portfolio-accent: 280 100% 70%;
-        --gradient-from: 263 70% 50%;
-        --gradient-to: 270 91% 65%;
     }
   .dark {
         --background: 224 71% 4%;
@@ -199,8 +197,6 @@
         --portfolio-primary: 263 70% 50%;
         --portfolio-secondary: 270 91% 65%;
         --portfolio-accent: 280 100% 70%;
-        --gradient-from: 263 70% 50%;
-        --gradient-to: 270 91% 65%;
     }
 }
 
@@ -219,7 +215,7 @@
 
 @layer components {
   .gradient-text {
-    @apply bg-gradient-to-r from-portfolio-primary to-portfolio-secondary bg-clip-text text-transparent;
+    @apply bg-portfolio-gradient bg-clip-text text-transparent;
   }
   
   .glass-morphism {

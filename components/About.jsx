@@ -68,7 +68,7 @@ const About = () => {
             {/* Left Side - Image & Stats */}
             <motion.div variants={itemVariants} className="space-y-8">
               <div className="relative group">
-                <div className="absolute inset-0 bg-gradient-to-br from-portfolio-primary/20 to-portfolio-secondary/20 rounded-2xl transform -rotate-6 group-hover:-rotate-3 transition-transform duration-300" />
+                <div className="absolute inset-0 bg-gradient-to-br from-portfolioPrimary/20 to-portfolioSecondary/20 rounded-2xl transform -rotate-6 group-hover:-rotate-3 transition-transform duration-300" />
                 <div className="relative bg-card rounded-2xl overflow-hidden shadow-xl hover:shadow-glow-lg transition-all duration-300">
                   <img
                     src="https://images.unsplash.com/photo-1584949091598-c31daaaa4aa9?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzR8MHwxfHNlYXJjaHwzfHxkZXZlbG9wZXIlMjB0ZWNofGVufDB8fHx8MTc1NjI4MzUwMnww&ixlib=rb-4.1.0&q=85"
@@ -89,7 +89,7 @@ const About = () => {
                     viewport={{ once: true }}
                     className="text-center p-4 rounded-lg bg-card shadow-md hover:shadow-glow transition-all duration-300"
                   >
-                    <Icon className="h-8 w-8 text-portfolio-primary mx-auto mb-2" />
+                    <Icon className="h-8 w-8 text-portfolioPrimary mx-auto mb-2" />
                     <motion.div
                       initial={{ scale: 0 }}
                       whileInView={{ scale: 1 }}
@@ -136,7 +136,7 @@ const About = () => {
                     <motion.span
                       key={tech}
                       whileHover={{ scale: 1.05 }}
-                      className="px-3 py-1 bg-portfolio-primary/10 text-portfolio-primary rounded-full text-sm font-medium hover-glow"
+                      className="px-3 py-1 bg-portfolioPrimary/10 text-portfolioPrimary rounded-full text-sm font-medium hover-glow"
                     >
                       {tech}
                     </motion.span>
@@ -167,7 +167,7 @@ const About = () => {
                           whileInView={{ width: `${level}%` }}
                           transition={{ delay: 0.5 + index * 0.1, duration: 1, ease: "easeOut" }}
                           viewport={{ once: true }}
-                          className="h-full bg-gradient-to-r from-portfolio-primary to-portfolio-secondary rounded-full"
+                          className="h-full bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary rounded-full"
                         />
                       </div>
                     </motion.div>

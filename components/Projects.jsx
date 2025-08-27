@@ -140,8 +140,8 @@ const Projects = () => {
                 onClick={() => setActiveFilter(filter)}
                 className={`transition-all duration-300 ${
                   activeFilter === filter
-                    ? 'bg-gradient-to-r from-portfolio-primary to-portfolio-secondary hover-glow'
-                    : 'hover:border-portfolio-primary hover:text-portfolio-primary'
+                    ? 'bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary hover-glow'
+                    : 'hover:border-portfolioPrimary hover:text-portfolioPrimary'
                 }`}
               >
                 <Filter className="w-4 h-4 mr-2" />
@@ -169,7 +169,7 @@ const Projects = () => {
                   whileHover={{ y: -10 }}
                   transition={{ duration: 0.3 }}
                 >
-                  <Card className="h-full overflow-hidden hover:shadow-glow-lg transition-all duration-300 border-2 hover:border-portfolio-primary/20 bg-card/80 backdrop-blur-sm">
+                  <Card className="h-full overflow-hidden hover:shadow-glow-lg transition-all duration-300 border-2 hover:border-portfolioPrimary/20 bg-card/80 backdrop-blur-sm">
                     <div className="relative overflow-hidden">
                       <img
                         src={project.image}
@@ -181,7 +181,7 @@ const Projects = () => {
                       <div className="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center space-x-4">
                         <motion.a
                           href={project.liveUrl}
-                          className="p-2 bg-white rounded-full text-black hover:bg-portfolio-primary hover:text-white transition-colors"
+                          className="p-2 bg-white rounded-full text-black hover:bg-portfolioPrimary hover:text-white transition-colors"
                           whileHover={{ scale: 1.1 }}
                           whileTap={{ scale: 0.9 }}
                         >
@@ -189,7 +189,7 @@ const Projects = () => {
                         </motion.a>
                         <motion.a
                           href={project.githubUrl}
-                          className="p-2 bg-white rounded-full text-black hover:bg-portfolio-primary hover:text-white transition-colors"
+                          className="p-2 bg-white rounded-full text-black hover:bg-portfolioPrimary hover:text-white transition-colors"
                           whileHover={{ scale: 1.1 }}
                           whileTap={{ scale: 0.9 }}
                         >
@@ -200,7 +200,7 @@ const Projects = () => {
                       {/* Featured Badge */}
                       {project.featured && (
                         <div className="absolute top-4 left-4">
-                          <span className="bg-gradient-to-r from-portfolio-primary to-portfolio-secondary text-white px-3 py-1 rounded-full text-xs font-medium">
+                          <span className="bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary text-white px-3 py-1 rounded-full text-xs font-medium">
                             Featured
                           </span>
                         </div>
@@ -209,7 +209,7 @@ const Projects = () => {
                     
                     <CardContent className="p-6 space-y-4">
                       <div className="space-y-2">
-                        <h3 className="text-xl font-bold group-hover:text-portfolio-primary transition-colors">
+                        <h3 className="text-xl font-bold group-hover:text-portfolioPrimary transition-colors">
                           {project.title}
                         </h3>
                         <p className="text-muted-foreground text-sm leading-relaxed">
@@ -221,7 +221,7 @@ const Projects = () => {
                         {project.technologies.map((tech) => (
                           <span
                             key={tech}
-                            className="px-2 py-1 bg-portfolio-primary/10 text-portfolio-primary rounded text-xs font-medium"
+                            className="px-2 py-1 bg-portfolioPrimary/10 text-portfolioPrimary rounded text-xs font-medium"
                           >
                             {tech}
                           </span>
@@ -242,7 +242,7 @@ const Projects = () => {
             <Button 
               variant="outline"
               size="lg"
-              className="hover:border-portfolio-primary hover:text-portfolio-primary hover-glow"
+              className="hover:border-portfolioPrimary hover:text-portfolioPrimary hover-glow"
             >
               <Github className="mr-2 h-5 w-5" />
               View All Projects on GitHub

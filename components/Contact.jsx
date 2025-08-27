@@ -117,7 +117,7 @@ const Contact = () => {
           <div className="grid lg:grid-cols-2 gap-12 items-start">
             {/* Contact Form */}
             <motion.div variants={itemVariants}>
-              <Card className="glass-morphism border-2 border-portfolio-primary/10 hover:border-portfolio-primary/20 transition-all duration-300">
+              <Card className="glass-morphism border-2 border-portfolioPrimary/10 hover:border-portfolioPrimary/20 transition-all duration-300">
                 <CardHeader>
                   <CardTitle className="text-2xl font-bold">Send Message</CardTitle>
                 </CardHeader>
@@ -132,7 +132,7 @@ const Contact = () => {
                           value={formData.name}
                           onChange={handleInputChange}
                           required
-                          className="focus:border-portfolio-primary focus:ring-portfolio-primary"
+                          className="focus:border-portfolioPrimary focus:ring-portfolioPrimary"
                           placeholder="Your full name"
                         />
                       </div>
@@ -145,7 +145,7 @@ const Contact = () => {
                           value={formData.email}
                           onChange={handleInputChange}
                           required
-                          className="focus:border-portfolio-primary focus:ring-portfolio-primary"
+                          className="focus:border-portfolioPrimary focus:ring-portfolioPrimary"
                           placeholder="your@email.com"
                         />
                       </div>
@@ -159,7 +159,7 @@ const Contact = () => {
                         value={formData.subject}
                         onChange={handleInputChange}
                         required
-                        className="focus:border-portfolio-primary focus:ring-portfolio-primary"
+                        className="focus:border-portfolioPrimary focus:ring-portfolioPrimary"
                         placeholder="Project inquiry, collaboration, etc."
                       />
                     </div>
@@ -173,7 +173,7 @@ const Contact = () => {
                         onChange={handleInputChange}
                         required
                         rows={5}
-                        className="focus:border-portfolio-primary focus:ring-portfolio-primary resize-none"
+                        className="focus:border-portfolioPrimary focus:ring-portfolioPrimary resize-none"
                         placeholder="Tell me about your project, timeline, and budget..."
                       />
                     </div>
@@ -181,7 +181,7 @@ const Contact = () => {
                     <Button
                       type="submit"
                       disabled={isSubmitting || isSubmitted}
-                      className="w-full bg-gradient-to-r from-portfolio-primary to-portfolio-secondary hover:from-portfolio-secondary hover:to-portfolio-accent hover-glow transition-all duration-300"
+                      className="w-full bg-gradient-to-r from-portfolioPrimary to-portfolioSecondary hover:from-portfolioSecondary hover:to-portfolioAccent hover-glow transition-all duration-300"
                     >
                       {isSubmitting ? (
                         <div className="flex items-center space-x-2">
@@ -227,12 +227,12 @@ const Contact = () => {
                     whileHover={{ scale: 1.02 }}
                     className="flex items-start space-x-4 p-4 rounded-lg bg-card/50 hover:bg-card transition-colors duration-300"
                   >
-                    <div className="w-12 h-12 bg-gradient-to-br from-portfolio-primary to-portfolio-secondary rounded-lg flex items-center justify-center shadow-glow flex-shrink-0">
+                    <div className="w-12 h-12 bg-gradient-to-br from-portfolioPrimary to-portfolioSecondary rounded-lg flex items-center justify-center shadow-glow flex-shrink-0">
                       <Icon className="h-6 w-6 text-white" />
                     </div>
                     <div className="space-y-1">
                       <h4 className="font-semibold">{title}</h4>
-                      <p className="text-portfolio-primary font-medium">{value}</p>
+                      <p className="text-portfolioPrimary font-medium">{value}</p>
                       <p className="text-sm text-muted-foreground">{description}</p>
                     </div>
                   </motion.div>
